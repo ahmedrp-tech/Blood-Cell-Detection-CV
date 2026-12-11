@@ -2,6 +2,8 @@
 
 A computer vision course project that treats blood cell counting as an image processing problem. Given a microscopy image of a blood smear, the notebook segments the cells and estimates how many red cells (RBC) and white cells (WBC) are present, then scores each method against the annotated ground truth by how far the count is off.
 
+The images come from the BCCD (Blood Cell Count Dataset), a set of blood smear micrographs with matching XML annotations.
+
 Five detection approaches are implemented and compared in the same notebook, all with OpenCV and NumPy, so the comparison is of the methods rather than of the libraries.
 
 ## The five approaches
@@ -29,7 +31,7 @@ pip install opencv-python numpy pandas matplotlib tqdm
 jupyter notebook Final_Notebook.ipynb
 ```
 
-The image set is not in the repository. Point the notebook at your copy before running the evaluation:
+The BCCD image set is not in the repository. Point the notebook at your copy before running the evaluation:
 
 ```python
 dataset_root = "YOUR_DATASET_PATH"   # expects JPEGImages/ and Annotations/
